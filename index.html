@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Abdullah Mohamed - Data Analyst portfolio showcasing Power BI dashboards, business intelligence, SQL, Python, and data storytelling projects.">
+  <title>Abdullah Mohamed | Data Analyst Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="cursor cursor-outer" aria-hidden="true"></div>
+  <div class="cursor cursor-dot" aria-hidden="true"></div>
+
+  <div class="loader" id="loader" role="status" aria-live="polite">
+    <div class="loader-card">
+      <div class="loader-logo">AM</div>
+      <p data-i18n="loader.text">جاري تحميل تجربة البيانات</p>
+      <div class="loader-track"><span id="loaderBar"></span></div>
+      <strong id="loaderPercent">0%</strong>
+    </div>
+  </div>
+
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <header class="site-header" id="siteHeader">
+    <nav class="nav" aria-label="Primary navigation">
+      <a class="brand magnetic" href="#home" aria-label="Abdullah Mohamed home">
+        <span>AM</span>
+        <strong>Abdullah Mohamed</strong>
+      </a>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-links" id="navLinks">
+        <a href="#home" data-i18n="nav.home">الرئيسية</a>
+        <a href="#about" data-i18n="nav.about">نبذة</a>
+        <a href="#skills" data-i18n="nav.skills">المهارات</a>
+        <a href="#projects" data-i18n="nav.projects">المشاريع</a>
+        <a href="#timeline" data-i18n="nav.timeline">المسار</a>
+        <a href="#contact" data-i18n="nav.contact">تواصل</a>
+        <button class="language-toggle magnetic" id="languageToggle" type="button" aria-label="Switch language">EN</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <canvas id="heroCanvas" aria-hidden="true"></canvas>
+      <div class="code-window" aria-label="SQL and Python code preview">
+        <div class="code-window-bar"><i></i><i></i><i></i><span>analytics.sql</span></div>
+        <pre><code><b>SELECT</b> revenue, margin
+<b>FROM</b> sales_data
+<b>GROUP BY</b> country;</code></pre>
+        <div class="code-python"><span>df.groupby(</span><em>"country"</em><span>)[</span><em>"revenue"</em><span>].sum()</span></div>
+      </div>
+      <div class="hero-content reveal">
+        <p class="eyebrow" data-i18n="hero.eyebrow">معرض أعمال ذكاء الأعمال</p>
+        <h1>Abdullah Mohamed</h1>
+        <h2><span id="typedRole">Data Analyst</span><span class="typing-cursor">|</span></h2>
+        <p class="hero-insight-title" data-i18n="hero.title">تحويل البيانات المعقدة إلى رؤى واضحة وقرارات أفضل</p>
+        <p class="hero-copy" data-i18n="hero.copy">تحويل البيانات المعقدة إلى رؤى واضحة وقرارات أعمال أفضل.</p>
+        <div class="hero-actions">
+          <a class="btn primary magnetic" href="#projects" data-i18n="hero.ctaWork">استكشف أعمالي</a>
+          <a class="btn secondary magnetic" href="#featured" data-i18n="hero.ctaFeatured">شاهد لوحة البيانات المميزة</a>
+          <a class="btn ghost magnetic" href="#contact" data-i18n="hero.ctaContact">تواصل معي</a>
+        </div>
+      </div>
+      <div class="hero-data-visuals reveal delay-2" aria-label="Data visualization preview">
+        <article class="data-float data-float-kpi">
+          <span data-i18n="hero.widgetOneLabel">التخصص</span>
+          <strong>+24.8%</strong>
+          <small data-i18n="hero.widgetOneText">لوحات رؤى تفاعلية</small>
+        </article>
+        <article class="data-float data-float-kpi data-float-sql">
+          <span data-i18n="hero.widgetTwoLabel">منهج العمل</span>
+          <strong>DATA FLOW</strong>
+          <small data-i18n="hero.widgetTwoText">نمذجة ومقاييس تحليلية</small>
+        </article>
+        <article class="data-float data-float-chart">
+          <span class="float-label">BAR CHART</span><i style="height:42%"></i><i style="height:70%"></i><i style="height:55%"></i><i style="height:88%"></i><i style="height:62%"></i>
+        </article>
+        <div class="data-float data-float-line"><span class="float-label">TREND</span><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="data-node node-a"></div><div class="data-node node-b"></div><div class="data-node node-c"></div>
+        <div class="data-flow flow-a"></div><div class="data-flow flow-b"></div><div class="data-flow flow-c"></div>
+      </div>
+    </section>
+
+    <section class="about section" id="about">
+      <div class="section-heading reveal">
+        <p class="eyebrow" data-i18n="about.eyebrow">نبذة</p>
+        <h2 data-i18n="about.heading">تفكير تحليلي وتنفيذ يركز على قيمة الأعمال.</h2>
+      </div>
+      <div class="about-card glass reveal">
+        <p data-i18n="about.bodyOne">اسمي عبدالله محمد، محلل بيانات شغوف بتحويل البيانات إلى رؤى أعمال واضحة وحلول تدعم اتخاذ القرار.</p>
+        <p data-i18n="about.bodyTwo">أكملت أكثر من 540+ ساعة من التعلم والتطبيق العملي في تحليل البيانات، وتطوير لوحات المعلومات، وتصوير البيانات، وذكاء الأعمال.</p>
+        <div class="about-counter">
+          <strong class="counter" data-target="763" data-suffix="+">0</strong>
+          <span data-i18n="about.counter">ساعة تعلم وتطبيق عملي</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="skills section" id="skills">
+      <div class="section-heading reveal">
+        <p class="eyebrow" data-i18n="skills.eyebrow">المهارات</p>
+        <h2 data-i18n="skills.heading">أدوات لتنظيف البيانات وبناء النماذج وتقديم لوحات جاهزة لاتخاذ القرار.</h2>
+      </div>
+      <div class="skills-grid" id="skillsGrid"></div>
+      <div class="data-network reveal" id="dataNetwork">
+        <svg class="dn-links" viewBox="0 0 640 640" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+          <defs>
+            <linearGradient id="dnGrad" gradientUnits="userSpaceOnUse" x1="25" y1="25" x2="615" y2="615">
+              <stop offset="0%" stop-color="#22D3EE"/>
+              <stop offset="100%" stop-color="#8B5CF6"/>
+            </linearGradient>
+          </defs>
+          <path class="dn-link" d="M320,320 L320,55"/>
+          <path class="dn-link" d="M320,320 L560,110"/>
+          <path class="dn-link" d="M320,320 L615,320"/>
+          <path class="dn-link" d="M320,320 L560,530"/>
+          <path class="dn-link" d="M320,320 L320,585"/>
+          <path class="dn-link" d="M320,320 L80,530"/>
+          <path class="dn-link" d="M320,320 L25,320"/>
+          <path class="dn-link" d="M320,320 L80,110"/>
+        </svg>
+        <div class="dn-center"><span id="dnCoreLabel">DATA</span><small id="dnCoreSub">INSIGHT CORE</small></div>
+        <div class="dn-node dn-1"><img src="assets/icons/python.svg" alt="Python"><small>Python</small></div>
+        <div class="dn-node dn-2"><img src="assets/icons/powerbi.svg" alt="Power BI"><small>Power BI</small></div>
+        <div class="dn-node dn-3"><img src="assets/icons/sql.svg" alt="SQL"><small>SQL</small></div>
+        <div class="dn-node dn-4"><img src="assets/icons/powerpivot.svg" alt="DAX"><small>DAX</small></div>
+        <div class="dn-node dn-5"><img src="assets/icons/excel.svg" alt="Excel"><small>Excel</small></div>
+        <div class="dn-node dn-6"><img src="assets/icons/pandas.svg" alt="Pandas"><small>Pandas</small></div>
+        <div class="dn-node dn-7"><img src="assets/icons/powerquery.svg" alt="Power Query"><small>Power Query</small></div>
+        <div class="dn-node dn-8"><img src="assets/icons/numpy.svg" alt="NumPy"><small>NumPy</small></div>
+      </div>
+    </section>
+
+    <section class="stats section">
+      <div class="stats-grid glass reveal">
+        <article><strong class="counter" data-target="763" data-suffix="+">0</strong><span data-i18n="stats.learning">ساعة من التعلم والممارسة والتدريب</span></article>
+        <article><strong class="counter" data-target="8" data-suffix="+">0</strong><span data-i18n="stats.tech">تقنيات أساسية</span></article>
+        <article><strong class="counter" data-target="9" data-suffix="+">0</strong><span data-i18n="stats.projects">مشاريع حقيقية</span></article>
+        <article><strong class="counter" data-target="100" data-suffix="%">0</strong><span data-i18n="stats.passion">شغف بالبيانات</span></article>
+      </div>
+    </section>
+
+    <section class="projects section" id="projects">
+      <div class="section-heading reveal">
+        <p class="eyebrow" data-i18n="projects.eyebrow">المشاريع</p>
+        <h2 data-i18n="projects.heading">أعمال Power BI حقيقية تجمع بين المقاييس والرؤى وسياق الأعمال.</h2>
+      </div>
+      <div class="projects-grid" id="projectsGrid"></div>
+    </section>
+
+    <section class="timeline section" id="timeline">
+      <div class="section-heading reveal">
+        <p class="eyebrow" data-i18n="timeline.eyebrow">المسار</p>
+        <h2 data-i18n="timeline.heading">بناء حلول تحليلية حديثة من البيانات الخام إلى ذكاء أعمال جاهز للإدارة.</h2>
+      </div>
+      <div class="timeline-list" id="timelineList"></div>
+    </section>
+
+    <section class="contact section" id="contact">
+      <div class="contact-panel glass reveal">
+        <div class="contact-copy">
+          <p class="eyebrow" data-i18n="contact.eyebrow">تواصل</p>
+          <h2 data-i18n="contact.heading">دع البيانات تحكي القصة التالية.</h2>
+          <p data-i18n="contact.copy">تواصل مع عبدالله محمد لتنفيذ لوحات Power BI، وتقارير ذكاء الأعمال، ونمذجة البيانات، وأتمتة التقارير، وتحليلات دعم القرار.</p>
+          <div class="contact-meta">
+            <span>Abdullah Mohamed</span>
+            <span>abdallah.analyst@gmail.com</span>
+            <span>01023324649</span>
+          </div>
+        </div>
+        <div class="contact-actions">
+          <a class="social magnetic" href="https://www.linkedin.com/in/abdallah-mohamed-6950b0387" target="_blank" rel="noopener">in<span data-i18n="contact.linkedin">لينكدإن</span></a>
+          <a class="social magnetic" href="mailto:abdallah.analyst@gmail.com">@<span data-i18n="contact.email">البريد الإلكتروني</span></a>
+          <a class="social magnetic" href="https://wa.me/201023324649?text=Hello%20Abdullah%2C%20I%20found%20your%20portfolio%20and%20I%27d%20like%20to%20contact%20you." target="_blank" rel="noopener">WA<span data-i18n="contact.whatsapp">واتساب</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p><span data-i18n="footer.text">تصميم وتطوير عبدالله محمد</span> <span id="year"></span></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
